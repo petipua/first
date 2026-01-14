@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praha v různých denních dobách</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Praha v různých denních dobách</h1>
+            <p class="time-display" id="timeDisplay"></p>
+            <p class="period-display" id="periodDisplay"></p>
+        </header>
+
+        <main>
+            <div class="photo-container">
+                <img id="currentPhoto" src="" alt="Praha" class="main-photo">
+                <div class="photo-caption" id="photoCaption"></div>
+            </div>
+
+            <div class="controls">
+                <button onclick="previousPeriod()" class="btn">← Předchozí</button>
+                <button onclick="nextPeriod()" class="btn">Další →</button>
+            </div>
+
+            <div class="time-periods">
+                <button onclick="setPeriod('night')" class="period-btn">🌙 Noc</button>
+                <button onclick="setPeriod('dawn')" class="period-btn">🌅 Úsvit</button>
+                <button onclick="setPeriod('morning')" class="period-btn">☀️ Ráno</button>
+                <button onclick="setPeriod('noon')" class="period-btn">🌞 Poledne</button>
+                <button onclick="setPeriod('afternoon')" class="period-btn">🌤️ Odpoledne</button>
+                <button onclick="setPeriod('evening')" class="period-btn">🌆 Večer</button>
+                <button onclick="setPeriod('dusk')" class="period-btn">🌇 Soumrak</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Aktuální čas: <span id="liveTime"></span></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
